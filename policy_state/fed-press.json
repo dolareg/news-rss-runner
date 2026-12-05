@@ -1,15 +1,19 @@
 [
  {
+  "title": "Federal Reserve Board announces approval of application by First Bancorp",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
+ },
+ {
   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
  },
  {
-  "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
- },
- {
   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
+ },
+ {
+  "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
  },
  {
   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -74,9 +78,5 @@
  {
   "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm"
- },
- {
-  "title": "Federal Reserve Board announces enforcement action against American Express Company to address, among other things, the firm’s failure to sufficiently detect and report certain suspicious activity related to money laundering",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261008a.htm"
  }
 ]
