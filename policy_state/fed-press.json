@@ -1,5 +1,13 @@
 [
  {
+  "title": "Federal Reserve issues FOMC statement",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+ },
+ {
+  "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm"
+ },
+ {
   "title": "Federal Reserve Board announces approval of application by First Bancorp",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm"
  },
@@ -8,12 +16,12 @@
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
  },
  {
-  "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
- },
- {
   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+ },
+ {
+  "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
  },
  {
   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -70,13 +78,5 @@
  {
   "title": "Federal Reserve Board announces termination of enforcement actions with Gardner Bancshares, Inc. and Small Business Bank",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261016a.htm"
- },
- {
-  "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm"
- },
- {
-  "title": "Federal Reserve Board releases results of the 2025 Survey of Consumer Finances, which provides the public and policymakers with detailed insights into the economic condition of American families",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261009a.htm"
  }
 ]
