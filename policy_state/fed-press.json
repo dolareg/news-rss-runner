@@ -1,5 +1,9 @@
 [
  {
+  "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+ },
+ {
   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm"
  },
@@ -44,12 +48,12 @@
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm"
  },
  {
-  "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
- },
- {
   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm"
+ },
+ {
+  "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+  "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm"
  },
  {
   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -74,9 +78,5 @@
  {
   "title": "Agencies extend comment period for proposed third-party risk management guidance",
   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm"
- },
- {
-  "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-  "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm"
  }
 ]
